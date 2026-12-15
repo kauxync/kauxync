@@ -1,0 +1,117 @@
+{
+  "username": "kauxync",
+  "name": "Kaushalendra",
+  "role": "Web Designer & Full-Stack Dev crafting interactive apps",
+  "location": "Global",
+  "photo": "profile/avatar.png",
+  "about": [
+    {
+      "message": "feat: building animated SVG profile cards with Node.js",
+      "date": "today"
+    },
+    {
+      "message": "learn: exploring WebGL shaders and CSS keyframe motion",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched interactive full-stack web workspace",
+      "date": "last month"
+    },
+    {
+      "message": "init: started coding and building for the web",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Vite", "icon": "vite" }
+  ],
+  "projects": [
+    {
+      "name": "axiombyte-app",
+      "url": "https://github.com/kauxync/axiombyte-app",
+      "description": "Full-stack TypeScript web application built with modern UI and clean architecture.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["typescript", "web-app", "fullstack"]
+    },
+    {
+      "name": "flexstudio",
+      "url": "https://github.com/kauxync/flexstudio",
+      "description": "Interactive design studio web experience crafted with responsive layouts.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["typescript", "design", "ui"]
+    },
+    {
+      "name": "velox-saas-landing",
+      "url": "https://github.com/kauxync/velox-saas-landing",
+      "description": "High-conversion SaaS landing page with sharp typography and smooth motion.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "tags": ["typescript", "saas", "landing"]
+    },
+    {
+      "name": "dhsgu-research-cell-mobile",
+      "url": "https://github.com/kauxync/dhsgu-research-cell-mobile",
+      "description": "Mobile-first portal for the DHSGU Research Cell built with JavaScript.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["javascript", "mobile", "portal"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@kauxync",
+      "url": "https://instagram.com/kauxync",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@kauxync",
+      "url": "https://github.com/kauxync",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/kauxync",
+      "url": "https://linkedin.com/in/kauxync",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "owner@kauxync.in",
+      "url": "mailto:owner@kauxync.in",
+      "icon": "mail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
